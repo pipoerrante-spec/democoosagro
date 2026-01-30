@@ -1,4 +1,10 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Coosagro · Portal Digital 2026 (Demo)
+
+Demo moderno y responsivo para transformar el sitio de la cooperativa chilena Coosagro en un portal digital (Agri-Tech/Fintech).
+
+**Stack**
+- Frontend: React + TypeScript (Next.js App Router) + Tailwind CSS
+- Backend (demo): Node.js vía Route Handlers (`/api/*`)
 
 ## Getting Started
 
@@ -16,9 +22,17 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Rutas principales
+- `/` Landing
+- `/simulador` Simulador de crédito (tasa demo 2,5% mensual)
+- `/solicitud` Formulario demo (Nombre, RUT, Teléfono)
+- `/portal` Login demo
+- `/portal/dashboard` Dashboard demo + Documentos Digitales
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## APIs (demo)
+- `GET /api/simular?monto=...&plazo=...`
+- `POST /api/solicitudes`
+- `GET /api/documentos` y `GET /api/documentos?id=...`
 
 ## Learn More
 
